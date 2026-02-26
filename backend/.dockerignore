@@ -1,0 +1,22 @@
+# Archivos y directorios a ignorar en la build de Docker
+node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+README.md
+INSTALLATION.md
+REQUERIMIENTOS.md
+TERMINOS-MEDICOS.md
+.env
+.env.local
+.env.*.local
+database.sqlite
+*.db
+uploads/*
+!uploads/.gitkeep
+.vscode
+.idea
+coverage
+.nyc_output
+*.log

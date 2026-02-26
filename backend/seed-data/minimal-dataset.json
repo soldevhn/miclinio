@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "email": "doctor@hospital.com",
+      "password": "Doctor123!",
+      "role": "doctor",
+      "isActive": true
+    }
+  ],
+  "consultorio": {
+    "nombre": "Consultorio General",
+    "direccion": "Calle Principal #100",
+    "telefono": "+504 2234-5678",
+    "descripcion": "Consultorio de medicina general",
+    "isActive": true
+  },
+  "doctor": {
+    "nombre": "Juan",
+    "apellido": "Pérez López",
+    "cedula": "98765432",
+    "especialidad": "Medicina General",
+    "telefono": "+504 9876-5432",
+    "direccion": "Col. Centro #200",
+    "userEmail": "doctor@hospital.com",
+    "consultorioNombre": "Consultorio General"
+  },
+  "patient": {
+    "nombre": "Pedro",
+    "apellido": "Ramírez García",
+    "identificacion": "0801-1990-00123",
+    "edad": 34,
+    "telefono": "+504 9555-1234",
+    "email": "pedro.ramirez@email.com",
+    "direccion": "Av. Juárez #300",
+    "sexo": "M",
+    "fechaNacimiento": "1990-01-01",
+    "fotoUrl": null,
+    "apd": "Hipertensión arterial en tratamiento",
+    "alergias": "Ninguna conocida"
+  }
+}

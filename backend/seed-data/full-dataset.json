@@ -1,0 +1,216 @@
+{
+  "users": [
+    {
+      "email": "dr.garcia@hospital.com",
+      "password": "Doctor123!",
+      "role": "doctor",
+      "isActive": true
+    },
+    {
+      "email": "dra.martinez@hospital.com",
+      "password": "Doctor123!",
+      "role": "doctor",
+      "isActive": true
+    },
+    {
+      "email": "dr.rodriguez@hospital.com",
+      "password": "Doctor123!",
+      "role": "doctor",
+      "isActive": true
+    }
+  ],
+  "consultorios": [
+    {
+      "nombre": "Consultorio Central",
+      "direccion": "Av. Principal #123, Piso 2",
+      "telefono": "+504 2234-5678",
+      "descripcion": "Consultorio principal con atención de medicina general y especialidades",
+      "isActive": true
+    },
+    {
+      "nombre": "Consultorio Norte",
+      "direccion": "Calle Norte #456",
+      "telefono": "+504 2765-4321",
+      "descripcion": "Sucursal norte, atención pediátrica y medicina familiar",
+      "isActive": true
+    }
+  ],
+  "doctors": [
+    {
+      "nombre": "Carlos",
+      "apellido": "García Mendoza",
+      "cedula": "12345678",
+      "especialidad": "Cardiología",
+      "telefono": "+504 9876-5432",
+      "direccion": "Col. Médica Sur #789",
+      "userEmail": "dr.garcia@hospital.com",
+      "consultorioNombre": "Consultorio Central"
+    },
+    {
+      "nombre": "Laura",
+      "apellido": "Martínez López",
+      "cedula": "87654321",
+      "especialidad": "Pediatría",
+      "telefono": "+504 9555-1234",
+      "direccion": "Col. Del Valle #321",
+      "userEmail": "dra.martinez@hospital.com",
+      "consultorioNombre": "Consultorio Norte"
+    },
+    {
+      "nombre": "Roberto",
+      "apellido": "Rodríguez Sánchez",
+      "cedula": "11223344",
+      "especialidad": "Medicina Interna",
+      "telefono": "+504 9444-7777",
+      "direccion": "Col. Roma #555",
+      "userEmail": "dr.rodriguez@hospital.com",
+      "consultorioNombre": "Consultorio Central"
+    }
+  ],
+  "patients": [
+    {
+      "nombre": "María",
+      "apellido": "González Pérez",
+      "identificacion": "0801-1985-12345",
+      "edad": 38,
+      "telefono": "+504 9111-2222",
+      "email": "maria.gonzalez@email.com",
+      "direccion": "Calle Reforma #100, Col. Centro",
+      "sexo": "F",
+      "fechaNacimiento": "1985-06-15",
+      "fotoUrl": "patient-maria-gonzalez.png",
+      "apd": "Hipertensión arterial controlada desde hace 5 años, Diabetes mellitus tipo 2 diagnosticada hace 2 años",
+      "alergias": "Penicilina (urticaria), Mariscos (reacción anafiláctica leve)"
+    },
+    {
+      "nombre": "Juan",
+      "apellido": "Ramírez Torres",
+      "identificacion": "1504-1992-23456",
+      "edad": 31,
+      "telefono": "+504 9333-4444",
+      "email": "juan.ramirez@email.com",
+      "direccion": "Av. Insurgentes #250",
+      "sexo": "M",
+      "fechaNacimiento": "1992-03-22",
+      "fotoUrl": "/uploads/patient-juan-ramirez.jpg",
+      "apd": "Asma bronquial leve, controlada con inhaladores. Fractura de tibia hace 3 años (consolidada)",
+      "alergias": "Polen, Ácaros del polvo"
+    },
+    {
+      "nombre": "Ana",
+      "apellido": "Fernández Ruiz",
+      "identificacion": "0801-1978-34567",
+      "edad": 45,
+      "telefono": "+504 9555-6666",
+      "email": "ana.fernandez@email.com",
+      "direccion": "Col. Polanco #789",
+      "sexo": "F",
+      "fechaNacimiento": "1978-09-08",
+      "fotoUrl": "/uploads/patient-ana-fernandez.png",
+      "apd": "Hipotiroidismo en tratamiento con levotiroxina, Colecistectomía hace 5 años",
+      "alergias": "Ninguna conocida"
+    },
+    {
+      "nombre": "Pedro",
+      "apellido": "Sánchez Morales",
+      "identificacion": "0501-1961-45678",
+      "edad": 62,
+      "telefono": "+504 9777-8888",
+      "email": "pedro.sanchez@email.com",
+      "direccion": "Col. Coyoacán #432",
+      "sexo": "M",
+      "fechaNacimiento": "1961-12-15",
+      "fotoUrl": "/uploads/patient-pedro-sanchez.jpg",
+      "apd": "Hipertensión arterial, Diabetes mellitus tipo 2, Enfermedad renal crónica estadio 3, Infarto al miocardio hace 4 años",
+      "alergias": "AINEs (gastritis severa)"
+    },
+    {
+      "nombre": "Sofía",
+      "apellido": "López Hernández",
+      "identificacion": "1801-2015-56789",
+      "edad": 8,
+      "telefono": "+504 9999-0000",
+      "email": "familia.lopez@email.com",
+      "direccion": "Col. Del Valle #567",
+      "sexo": "F",
+      "fechaNacimiento": "2015-04-20",
+      "fotoUrl": null,
+      "apd": "Ninguno",
+      "alergias": "Ninguna conocida"
+    }
+  ],
+  "consultas": [
+    {
+      "doctorCedula": "12345678",
+      "patientIdentificacion": "0801-1985-12345",
+      "fechaConsulta": "2026-01-15",
+      "hea": "Paciente refiere dolor precordial opresivo de inicio súbito hace 2 horas, irradiado a brazo izquierdo y mandíbula. Intensidad 8/10. Asociado a diaforesis y náuseas. Niega síncope o pérdida de consciencia. Antecedente de hipertensión arterial controlada y diabetes mellitus tipo 2.",
+      "examenFisico": "Paciente en regular estado general, ansiosa, diaforética. TA: 150/95 mmHg, FC: 98 lpm, FR: 22 rpm, T°: 36.8°C. Peso: 72 kg, Talla: 1.62 m. Consciente, orientada. Palidez de tegumentos. Cuello: ingurgitación yugular leve. Tórax: ruidos cardíacos rítmicos, taquicárdicos, sin soplos audibles. Campos pulmonares bien ventilados. Abdomen: blando, depresible, no doloroso. Extremidades: pulsos periféricos presentes, no edema.",
+      "diagnostico": "Síndrome coronario agudo - Angina inestable. A descartar infarto agudo al miocardio",
+      "tratamiento": "1. REFERENCIA URGENTE A URGENCIAS PARA VALORACIÓN CARDIOLÓGICA\n2. AAS 300mg VO stat\n3. Nitroglicerina sublingual 0.4mg SOS\n4. Traslado en ambulancia con monitoreo continuo\n5. Ayuno absoluto\n6. Acceso venoso periférico\n7. Oxígeno suplementario 3 L/min por puntas nasales\n\nIndicaciones entregadas a familiar. Se llama a ambulancia.",
+      "observaciones": "URGENCIA CARDIOLÓGICA. Paciente referida de inmediato. EKG pendiente en hospital receptor. Troponinas y enzimas cardíacas pendientes.",
+      "temperatura": 36.8,
+      "presionSistolica": 150,
+      "presionDiastolica": 95,
+      "frecuenciaCardiaca": 98,
+      "frecuenciaRespiratoria": 22,
+      "peso": 72,
+      "talla": 1.62,
+      "examenes": ["/uploads/electrocardiograma-20260115.jpg", "/uploads/laboratorios-20260115.pdf"]
+    },
+    {
+      "doctorCedula": "87654321",
+      "patientIdentificacion": "1801-2015-56789",
+      "fechaConsulta": "2026-01-18",
+      "hea": "Madre refiere que la paciente presenta fiebre de 39°C desde hace 24 horas, tos seca irritativa, rinorrea hialina y malestar general. Niega dificultad respiratoria. Ha estado tomando paracetamol con mejoría parcial de la fiebre. No ha presentado vómito ni diarrea. Adecuada ingesta de líquidos.",
+      "examenFisico": "Paciente pediátrica en buen estado general, activa, reactiva. TA: 95/60 mmHg, FC: 108 lpm, FR: 24 rpm, T°: 38.5°C. Peso: 24 kg, Talla: 1.22 m. Orofaringe: hiperemia faríngea leve, amígdalas sin exudado. Cuello: ganglios cervicales palpables, móviles, no dolorosos. Tórax: campos pulmonares bien ventilados, sin estertores ni sibilancias. Ruidos cardíacos rítmicos. Abdomen: blando, depresible, ruidos intestinales normales. Piel: hidratada, llenado capilar <2 segundos.",
+      "diagnostico": "Rinofaringitis aguda viral",
+      "tratamiento": "1. Paracetamol 240mg (10ml) VO cada 6 horas por 5 días (solo si fiebre >38°C)\n2. Abundantes líquidos orales\n3. Reposo relativo\n4. Lavados nasales con solución salina 3-4 veces al día\n5. Dieta normal según tolerancia\n\nSignos de alarma:\n- Dificultad respiratoria\n- Rechazo a líquidos\n- Fiebre persistente >3 días\n- Decaimiento importante\n\nControl en 3 días o antes si presenta signos de alarma.",
+      "observaciones": "Evolución esperada favorable. Proceso viral autolimitado. Orientación a madre sobre signos de alarma.",
+      "temperatura": 38.5,
+      "presionSistolica": 95,
+      "presionDiastolica": 60,
+      "frecuenciaCardiaca": 108,
+      "frecuenciaRespiratoria": 24,
+      "peso": 24,
+      "talla": 1.22,
+      "examenes": []
+    },
+    {
+      "doctorCedula": "11223344",
+      "patientIdentificacion": "0501-1961-45678",
+      "fechaConsulta": "2026-01-20",
+      "hea": "Paciente acude a control de enfermedades crónicas. Refiere buen apego a tratamiento antihipertensivo y antidiabético. Realiza monitoreo de glucemia capilar en casa con cifras entre 110-140 mg/dL en ayuno. Niega síntomas de descontrol (poliuria, polidipsia, pérdida de peso). Mantiene dieta baja en sodio y azúcares. Camina 30 minutos diarios. Última revisión de función renal hace 3 meses con creatinina 1.8 mg/dL.",
+      "examenFisico": "Paciente en buen estado general, consciente, orientado, cooperador. TA: 130/80 mmHg, FC: 76 lpm, FR: 16 rpm, T°: 36.5°C. Peso: 78 kg, Talla: 1.70 m. IMC: 27 (sobrepeso). Cardiopulmonar: ruidos cardíacos rítmicos, no soplos. Campos pulmonares bien ventilados. Abdomen: globoso por panículo adiposo, blando, no doloroso, no visceromegalias. Extremidades: pulsos pedios presentes y simétricos, no edema, sensibilidad conservada.",
+      "diagnostico": "1. Diabetes mellitus tipo 2, controlada\n2. Hipertensión arterial sistémica, controlada\n3. Enfermedad renal crónica estadio 3\n4. Sobrepeso\n5. Estado post-infarto al miocardio (4 años)",
+      "tratamiento": "CONTINUAR:\n1. Metformina 850mg VO cada 12 horas\n2. Losartán 50mg VO cada 24 horas\n3. Atorvastatina 20mg VO cada 24 horas\n4. AAS 100mg VO cada 24 horas\n\nMEDIDAS NO FARMACOLÓGICAS:\n- Dieta baja en sodio (<2g/día) y azúcares refinados\n- Control de porciones\n- Ejercicio: caminar 30-45 min diarios\n- Monitoreo de glucemia capilar 2-3 veces/semana\n- Control de peso\n\nLABORATORIOS DE CONTROL:\n- Glucosa en ayuno\n- HbA1c\n- Perfil de lípidos\n- Creatinina y BUN\n- Examen general de orina\n\nCita en 3 meses con resultados de laboratorio.",
+      "observaciones": "Paciente con adecuado control metabólico. Buen apego a tratamiento. Mantener vigilancia de función renal. Reforzar importancia de dieta y ejercicio.",
+      "temperatura": 36.5,
+      "presionSistolica": 130,
+      "presionDiastolica": 80,
+      "frecuenciaCardiaca": 76,
+      "frecuenciaRespiratoria": 16,
+      "peso": 78,
+      "talla": 1.70,
+      "examenes": ["/uploads/laboratorios-noviembre-2025.pdf"]
+    },
+    {
+      "doctorCedula": "11223344",
+      "patientIdentificacion": "1504-1992-23456",
+      "fechaConsulta": "2026-01-19",
+      "hea": "Paciente refiere episodio de disnea y sibilancias desde hace 2 días, asociado a tos con expectoración blanquecina. Desencadenado por cambios de temperatura. Ha utilizado su inhalador de rescate (salbutamol) con mejoría parcial. Niega fiebre, dolor torácico o hemoptisis. Antecedente de asma bronquial.",
+      "examenFisico": "Paciente en regular estado general. TA: 120/75 mmHg, FC: 88 lpm, FR: 24 rpm, T°: 36.7°C, SatO2: 94% aire ambiente. Peso: 70 kg, Talla: 1.75 m. Tórax: taquipnea leve, uso discreto de músculos accesorios. Sibilancias espiratorias bilaterales difusas. No estertores. Ruidos cardíacos rítmicos. Resto de exploración sin alteraciones.",
+      "diagnostico": "Exacerbación aguda de asma bronquial leve-moderada",
+      "tratamiento": "1. Salbutamol inhalador 2 disparos cada 4-6 horas por 7 días (usar con cámara espaciadora)\n2. Prednisona 40mg VO cada 24 horas por 5 días\n3. Montelukast 10mg VO cada 24 horas (continuar tratamiento de control)\n4. Abundantes líquidos\n5. Evitar irritantes respiratorios (humo, polvo, cambios bruscos de temperatura)\n6. Fluidificante: Ambroxol 30mg VO cada 8 horas por 5 días\n\nSignos de alarma:\n- Dificultad respiratoria severa\n- Uso importante de músculos accesorios\n- Imposibilidad para hablar en frases completas\n- Cianosis\n- No respuesta a inhalador de rescate\n\nControl en 5 días. Acudir a urgencias si signos de alarma.",
+      "observaciones": "Crisis asmática desencadenada por factores ambientales. Requiere optimización de tratamiento de control. Considerar espirometría en control.",
+      "temperatura": 36.7,
+      "presionSistolica": 120,
+      "presionDiastolica": 75,
+      "frecuenciaCardiaca": 88,
+      "frecuenciaRespiratoria": 24,
+      "peso": 70,
+      "talla": 1.75,
+      "examenes": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: demo-medicos-backend
+    ports:
+      - "3000:3000"
+    volumes:
+      # Hot-reload: sincronizar código fuente
+      - ./backend/src:/app/src
+      # Persistir la base de datos
+      - ./backend/database.sqlite:/app/database.sqlite
+      # Persistir uploads
+      - ./backend/uploads:/app/uploads
+      # Excluir node_modules del host
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      - PORT=3000
+      - DATABASE_PATH=./database.sqlite
+      - JWT_SECRET=demomedicos
+      - JWT_EXPIRATION=24h
+      - MAX_FILE_SIZE=5242880
+      - UPLOAD_PATH=./uploads
+    restart: unless-stopped
+    networks:
+      - demo-medicos-network
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  demo-medicos-network:
+    driver: bridge

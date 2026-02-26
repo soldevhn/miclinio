@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+}
+
+/* Forzar modo claro siempre - no usar modo oscuro del sistema */
+body {
+  background: #ffffff !important;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  background: #ffffff !important;
+}
+
+/* Asegurar que los inputs tengan texto visible */
+input, textarea, select {
+  color: #111827 !important; /* text-gray-900 */
+}
+
+input::placeholder, textarea::placeholder {
+  color: #9ca3af !important; /* text-gray-400 */
+}

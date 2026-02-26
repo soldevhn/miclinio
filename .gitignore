@@ -1,0 +1,50 @@
+# compiled output
+backend/dist
+backend/node_modules
+backend/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+backend/coverage
+backend/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+backend/.env
+backend/.env.local
+backend/.env.*.local
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
